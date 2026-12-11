@@ -3,26 +3,41 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Jean Némarr – Chanson – Ce que vous voulez</title>
+	<title>Sofiia Donos – Maneskin Gossip</title>
 	<style>
-		body { font-family: system-ui; }
+
+		@import url('https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap');
+
+		body { 
+			font-family: 'Zen Dots', sans-serif; 
+			background-color: #000000;
+			color: #ffffff;
+			margin: 0;
+			min-height: 100vh;
+			display: flex;
+			flex-direction: column;
+			align-items: center;     
+			justify-content: center;  
+			text-align: center;
+		}
 
 		/* reglages pour tout */
 		.karaoke .karaoke-line {
-			font-size: 1.5rem;
-			margin: .4em 0;
+			font-size: 5rem;
+			line-height: 1.5;
+			margin: 1.2em 0;
 			transition: opacity .2s, color .2s;
 		}
 
 		/* lignes futurs */
 		.karaoke-line {
-			color: green;
+			color: rgb(0, 0, 0);
 			opacity: 0.5
 		}
 
 		/* lignes passées */
 		.karaoke-past { 
-			color: blue; 
+			color: rgb(0, 0, 0); 
 			opacity: 0.5;
 		}
 
@@ -30,12 +45,12 @@
 		.karaoke-current {
 			opacity: 1;
 			font-weight: bold;
-			color: magenta;
+			color: rgb(255, 255, 255);
 		}
 	</style>
 </head>
 <body>
-	<h1>Projet super de Jean Némarr</h1>
+	<h1>Projet Sofiia Donos</h1>
 
 	<main id="stage"></main>
 
@@ -45,7 +60,7 @@
 			compressWhitespace: true,
 			oneLine: false,   // show every line; the current one gets .karaoke-current
 		});
-		await k.load('song.lrc');   // or k.loadText(lrcString)
+		await k.load('maneskin.lrc');   // or k.loadText(lrcString)
 		k.play();
 	</script>
 </body>
