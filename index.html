@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Jean Némarr – Chanson – Ce que vous voulez</title>
+	<style>
+		body { font-family: system-ui; }
+
+		/* reglages pour tout */
+		.karaoke .karaoke-line {
+			font-size: 1.5rem;
+			margin: .4em 0;
+			transition: opacity .2s, color .2s;
+		}
+
+		/* lignes futurs */
+		.karaoke-line {
+			color: green;
+			opacity: 0.5
+		}
+
+		/* lignes passées */
+		.karaoke-past { 
+			color: blue; 
+			opacity: 0.5;
+		}
+
+		/* ligne actuel */
+		.karaoke-current {
+			opacity: 1;
+			font-weight: bold;
+			color: magenta;
+		}
+	</style>
+</head>
+<body>
+	<h1>Projet super de Jean Némarr</h1>
+
+	<main id="stage"></main>
+
+	<script src="karaoke.js"></script>
+	<script type="module">
+		const k = new Karaoke(document.getElementById('stage'), {
+			compressWhitespace: true,
+			oneLine: false,   // show every line; the current one gets .karaoke-current
+		});
+		await k.load('song.lrc');   // or k.loadText(lrcString)
+		k.play();
+	</script>
+</body>
+</html>
